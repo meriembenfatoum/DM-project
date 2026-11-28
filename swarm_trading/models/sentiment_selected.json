@@ -1,0 +1,74 @@
+{
+  "selected": "nb",
+  "val_f1_nb": 0.6786595135052486,
+  "val_f1_transformer": 0.6704221432919284,
+  "nb_params": {
+    "nb__alpha": 0.1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "transformer_cfg": {
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 2,
+    "ff": 128,
+    "max_len": 64,
+    "vocab_min_freq": 2,
+    "epochs": 30,
+    "lr": 0.0005,
+    "batch": 64,
+    "dropout": 0.1
+  },
+  "transformer_params": 311299,
+  "mcnemar": {
+    "nb_only_correct": 137,
+    "tr_only_correct": 96,
+    "p_value": 0.008638406577337611
+  },
+  "top_words_nb": {
+    "negative": [
+      "down from",
+      "mn down",
+      "decreased to",
+      "profit decreased",
+      "fell to",
+      "profit fell",
+      "sales decreased",
+      "warning",
+      "profit warning",
+      "down to",
+      "a profit",
+      "down"
+    ],
+    "neutral": [
+      "disclosed",
+      "details",
+      "no",
+      "headquartered",
+      "the order",
+      "headquartered in",
+      "www",
+      "not disclosed",
+      "any",
+      "loan",
+      "includes",
+      "is about"
+    ],
+    "positive": [
+      "up from",
+      "profit rose",
+      "mn up",
+      "rose to",
+      "improved",
+      "signed a",
+      "been awarded",
+      "<num> up",
+      "period increased",
+      "increased by",
+      "increased respectively",
+      "both operating"
+    ]
+  }
+}

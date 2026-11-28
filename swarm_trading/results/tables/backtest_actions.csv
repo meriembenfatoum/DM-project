@@ -1,0 +1,13 @@
+,,HOLD,BUY,SELL
+Test (2014-01 → 2016-06),Buy & Hold (équipondéré),3768,6,0
+Test (2014-01 → 2016-06),Technique seul,3503,136,135
+Test (2014-01 → 2016-06),Technique + Sentiment,3327,226,221
+Test (2014-01 → 2016-06),Technique + Risque,3318,222,234
+Test (2014-01 → 2016-06),Overlay risque seul,3640,64,70
+Test (2014-01 → 2016-06),Swarm complet,3318,222,234
+"Test 2 (2016-07 → 2020-03, sans news)",Buy & Hold (équipondéré),5652,6,0
+"Test 2 (2016-07 → 2020-03, sans news)",Technique seul,5258,200,200
+"Test 2 (2016-07 → 2020-03, sans news)",Technique + Sentiment,5082,288,288
+"Test 2 (2016-07 → 2020-03, sans news)",Technique + Risque,4923,345,390
+"Test 2 (2016-07 → 2020-03, sans news)",Overlay risque seul,5423,98,137
+"Test 2 (2016-07 → 2020-03, sans news)",Swarm complet,4923,345,390

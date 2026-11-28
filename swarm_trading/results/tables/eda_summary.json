@@ -1,0 +1,11 @@
+{
+  "news_raw": 4846,
+  "news_dupes": 8,
+  "news_final": 4838,
+  "news_len_mean": 23.089913187267467,
+  "headlines_total": 73607,
+  "headline_days": 2943,
+  "headlines_first": "2008-06-08",
+  "headlines_last": "2016-07-01",
+  "headlines_per_day_median": 25.0
+}

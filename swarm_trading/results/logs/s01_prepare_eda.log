@@ -1,0 +1,36 @@
+[    0.1s] Couverture des prix :
+        Première date Dernière date  Lignes brutes  Lignes retirées  Lignes finales  Prix min  Prix max
+Ticker                                                                                                
+AAPL      1980-12-12    2020-04-01           9909                0            9909    0.1556    327.20
+MSFT      1986-03-13    2020-04-01           8584                0            8584    0.0579    188.19
+AMZN      1997-05-15    2020-04-01           5758                0            5758    1.3958   2170.22
+GOOG      2004-08-19    2020-04-01           3932                0            3932   49.8183   1526.69
+NVDA      1999-01-22    2020-04-01           5334                1            5333    1.2559    314.51
+INTC      1980-03-17    2020-04-01          10098                1           10097    0.1360     68.13
+QQQ       1999-03-10    2020-04-01           5301                0            5301   17.5215    236.48
+[    1.0s] Statistiques des rendements :
+         Moyenne (%/j)  Écart-type (%/j)  Vol. ann. (%)  Asymétrie  Kurtosis (excès)  Min (%)  Max (%)  Jarque-Bera p  ADF p (log-prix)  ADF p (rendements)  ACF lag1
+Ticker                                                                                                                                                              
+AAPL           0.1068            2.0898        33.1750    -0.3201            6.2810 -19.7470  13.0194            0.0            0.5106                 0.0   -0.0248
+MSFT           0.0537            1.7095        27.1380    -0.0414           11.8106 -15.9453  17.0625            0.0            0.9952                 0.0   -0.1198
+AMZN           0.0980            2.4120        38.2899     0.4555           14.7948 -24.6182  23.8621            0.0            0.9396                 0.0   -0.0081
+GOOG           0.0637            1.8674        29.6435     0.3706            9.5280 -12.3402  18.2251            0.0            0.5210                 0.0   -0.0306
+NVDA           0.0916            3.0102        47.7849    -0.4935           11.3349 -36.7108  26.0876            0.0            0.9419                 0.0   -0.0296
+INTC           0.0319            1.8936        30.0593    -0.2742           10.2958 -19.8957  17.8324            0.0            0.8998                 0.0   -0.1282
+QQQ            0.0428            1.3275        21.0742    -0.3688            9.5313 -12.7592  11.4799            0.0            0.9492                 0.0   -0.0961
+[    2.6s] Panel : (43613, 30) 1980-03-17 -> 2020-04-01
+[    2.6s] Découpage :
+                          Début         Fin  Observations  Jours de bourse  % jours haussiers (y_up)  % évènements de risque (y_risk)
+Bloc                                                                                                                                
+Entraînement LSTM   2005-01-01  2012-12-31         12078             2013                     50.60                            14.66
+Validation          2013-01-01  2013-12-31          1512              252                     51.85                            12.17
+Test                2014-01-01  2016-06-30          3774              629                     51.64                            14.31
+Test 2 (sans news)  2016-07-01  2020-03-31          5658              943                     54.29                            12.60
+[    3.3s] Corpus annoté : brut 4846 doublons 8 final 4838 
+           Effectif      %
+label                    
+neutral       2872  59.36
+positive      1362  28.15
+negative       604  12.48
+[    3.9s] Titres datés : {'news_raw': 4846, 'news_dupes': 8, 'news_final': 4838, 'news_len_mean': 23.089913187267467, 'headlines_total': 73607, 'headline_days': 2943, 'headlines_first': '2008-06-08', 'headlines_last': '2016-07-01', 'headlines_per_day_median': 25.0}
+[    3.9s] EDA terminée.

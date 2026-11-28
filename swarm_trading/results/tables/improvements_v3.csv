@@ -1,0 +1,11 @@
+Version du swarm,Période,Paramètres (2013),Sharpe,Max Drawdown,Rendement total,Turnover ann.,Nb transactions
+v2 : sans amélioration,Test,"{'theta': 2.0, 'w_sent': 1.0, 'tau': 1.01, 'min_hold': 1, 'theta_nonews': 1.0, 'tau_nonews': 1.01}",-0.3333,-0.1304,-0.0706,12.8195,333
+v2 : sans amélioration,Test 2,"{'theta': 2.0, 'w_sent': 1.0, 'tau': 1.01, 'min_hold': 1, 'theta_nonews': 1.0, 'tau_nonews': 1.01}",1.6924,-0.0875,0.6959,16.8713,691
++ prévision de volatilité (LSTM/RNN),Test,"{'theta': 1.0, 'w_sent': 1.0, 'tau': 1.01, 'min_hold': 1, 'theta_nonews': 1.0, 'tau_nonews': 1.01}",-0.1773,-0.141,-0.0437,37.5671,843
++ prévision de volatilité (LSTM/RNN),Test 2,"{'theta': 1.0, 'w_sent': 1.0, 'tau': 1.01, 'min_hold': 1, 'theta_nonews': 1.0, 'tau_nonews': 1.01}",1.5903,-0.0968,0.6387,17.078,669
++ prévision de vol. + durée min. de détention (v3),Test,"{'theta': 0.5, 'w_sent': 0.0, 'tau': 0.184652, 'min_hold': 10, 'theta_nonews': 0.5, 'tau_nonews': 0.184652}",0.2721,-0.0868,0.0476,20.1949,456
++ prévision de vol. + durée min. de détention (v3),Test 2,"{'theta': 0.5, 'w_sent': 0.0, 'tau': 0.184652, 'min_hold': 10, 'theta_nonews': 0.5, 'tau_nonews': 0.184652}",1.4108,-0.1012,0.6207,20.2652,735
+Overlay risque — volatilité passée (v2),Test,{'tau': 1.01},0.9192,-0.0971,0.2986,3.236,192
+Overlay risque — volatilité passée (v2),Test 2,{'tau': 1.01},1.6276,-0.1338,1.1179,2.6571,285
+Overlay risque — volatilité prévue (v3),Test,{'tau': 1.01},1.0336,-0.1129,0.3444,1.9061,134
+Overlay risque — volatilité prévue (v3),Test 2,{'tau': 1.01},1.5483,-0.1505,1.0775,1.8525,235

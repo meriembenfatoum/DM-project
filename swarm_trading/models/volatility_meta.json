@@ -1,0 +1,14 @@
+{
+  "selected_cell": "rnn",
+  "use_vol_forecast": true,
+  "y_mu": -1.2407147884368896,
+  "y_sd": 0.5386170148849487,
+  "horizon": 10,
+  "val_rmse": {
+    "LSTM ensemble": 0.42051739129426957,
+    "RNN ensemble": 0.4180141745245853,
+    "Persistance vol_20 (référence)": 0.5041118484717316,
+    "Persistance vol_60": 0.47503200342155044,
+    "Régression linéaire (dernier jour)": 0.43070281456084286
+  }
+}

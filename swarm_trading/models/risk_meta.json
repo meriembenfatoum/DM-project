@@ -1,0 +1,44 @@
+{
+  "tau_candidates": [
+    0.162704,
+    0.170715,
+    0.184652,
+    0.196555
+  ],
+  "C_sent": 1.0,
+  "C_nosent": 10.0,
+  "use_sent_in_risk": false,
+  "val_auc_sent": 0.5319661799371398,
+  "val_auc_nosent": 0.5518677972760607,
+  "features_sent": [
+    "vol_20",
+    "vol_60",
+    "atr_14",
+    "dist_sma200",
+    "drawdown_252",
+    "rsi_14",
+    "ret_5",
+    "ret_20",
+    "vol_z",
+    "qqq_vol_20",
+    "qqq_dist_sma200",
+    "qqq_ret_20",
+    "sent_mean",
+    "sent_z",
+    "sent_neg_share"
+  ],
+  "features_nosent": [
+    "vol_20",
+    "vol_60",
+    "atr_14",
+    "dist_sma200",
+    "drawdown_252",
+    "rsi_14",
+    "ret_5",
+    "ret_20",
+    "vol_z",
+    "qqq_vol_20",
+    "qqq_dist_sma200",
+    "qqq_ret_20"
+  ]
+}

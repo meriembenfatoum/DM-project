@@ -1,0 +1,9 @@
+Titre,P(neg),P(neu),P(pos),Classe
+S. Korea Detects Unusual Submarine Activity From North as Envoys Meet,0.049,0.811,0.14,neutral
+Multiple explosions reported at US military facility in Japan,0.029,0.734,0.237,neutral
+"Twitter has killed Politwoops, which monitored politicians deleted tweets in 30 countries",0.034,0.685,0.281,neutral
+"Russia fined $115,000 for snubbing Canadas anthem at world hockey championships",0.258,0.383,0.359,neutral
+"Twitter has forced 30 websites that archive politician's deleted tweets to shut down, removing an effective tool to keep politicians honest",0.323,0.552,0.125,neutral
+Two Ashley Madison clients reported to have taken their lives after hackers published their details - Canada police,0.051,0.854,0.095,neutral
+Chinese troops head to border with North Korea,0.015,0.691,0.294,neutral
+"The Australian Stock Market has plunged 2.5% in the first 20 minutes of opening for the week, losing $20 billion. The Chinese Stock Market has dropped 7% just an hour after opening, and the ripple effects are starting to be seen worldwide as markets open",0.275,0.244,0.481,positive

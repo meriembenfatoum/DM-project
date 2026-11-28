@@ -1,0 +1,29 @@
+{
+  "Buy & Hold (équipondéré)": {},
+  "Technique seul": {
+    "theta": 1.0,
+    "min_hold": 10
+  },
+  "Technique + Sentiment": {
+    "theta": 0.5,
+    "w_sent": 0.5,
+    "min_hold": 10
+  },
+  "Technique + Risque": {
+    "theta": 0.5,
+    "tau": 0.184652,
+    "min_hold": 10
+  },
+  "Overlay risque seul": {
+    "tau": 1.01
+  },
+  "Swarm complet": {
+    "theta": 0.5,
+    "w_sent": 0.0,
+    "tau": 0.184652,
+    "min_hold": 10,
+    "theta_nonews": 0.5,
+    "tau_nonews": 0.184652
+  },
+  "use_sent_in_risk": false
+}

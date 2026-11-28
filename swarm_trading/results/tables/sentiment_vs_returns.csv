@@ -1,0 +1,10 @@
+Période,Feature,Spearman ρ,p-value,n
+Entraînement (2008-08→2012),sent_mean,-0.0401,0.182,1107
+Entraînement (2008-08→2012),sent_z,-0.0271,0.3669,1107
+Entraînement (2008-08→2012),sent_neg_share,-0.0651,0.0302,1107
+Validation 2013,sent_mean,-0.1292,0.0403,252
+Validation 2013,sent_z,-0.1282,0.042,252
+Validation 2013,sent_neg_share,0.1035,0.1011,252
+Test (2014→2016-06),sent_mean,-0.0255,0.5224,629
+Test (2014→2016-06),sent_z,-0.0271,0.4978,629
+Test (2014→2016-06),sent_neg_share,-0.0207,0.6045,629

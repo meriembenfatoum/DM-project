@@ -1,0 +1,5 @@
+,AUC,AUC,AUC,AUC,Accuracy,Accuracy,Accuracy,Accuracy
+Bloc,train,val,test,test2,train,val,test,test2
+Modèle,,,,,,,,
+LSTM ensemble,0.5506,0.4977,0.4889,0.5172,0.5394,0.5179,0.4995,0.5396
+RNN ensemble,0.5419,0.5149,0.4834,0.5266,0.5295,0.5093,0.4873,0.5359

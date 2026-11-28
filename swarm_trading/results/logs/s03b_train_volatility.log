@@ -1,0 +1,18 @@
+[    0.8s] Séquences : (11884, 30, 14) cible log-vol : moyenne -1.241 écart-type 0.539
+[    4.0s] vol lstm graine 11 : 12 époques, meilleure val MSE (standardisée) = 0.6023
+[    8.1s] vol lstm graine 22 : 16 époques, meilleure val MSE (standardisée) = 0.6187
+[   11.9s] vol lstm graine 33 : 13 époques, meilleure val MSE (standardisée) = 0.6184
+[   13.5s] vol rnn graine 11 : 8 époques, meilleure val MSE (standardisée) = 0.6148
+[   16.4s] vol rnn graine 22 : 17 époques, meilleure val MSE (standardisée) = 0.5980
+[   19.7s] vol rnn graine 33 : 17 époques, meilleure val MSE (standardisée) = 0.6107
+[   19.8s] 
+                                    RMSE (log-vol)                      R²                
+Bloc                                          val    test   test2     val    test   test2
+Modèle                                                                                   
+LSTM ensemble                              0.4205  0.4141  0.4554  0.0177  0.1393  0.4221
+Persistance vol_20 (référence)             0.5041  0.5425  0.5344 -0.4117 -0.4771  0.2042
+Persistance vol_60                         0.4750  0.4808  0.5316 -0.2535 -0.1604  0.2127
+RNN ensemble                               0.4180  0.4119  0.4557  0.0293  0.1485  0.4214
+Régression linéaire (dernier jour)         0.4307  0.4233  0.4836 -0.0305  0.1006  0.3483
+[   19.8s] Architecture retenue : rnn (RMSE val 0.4180) ; persistance vol_20 : 0.5041 => utilisée par l'agent de risque : True
+[   20.2s] Étape 3b terminée.

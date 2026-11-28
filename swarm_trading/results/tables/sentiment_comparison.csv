@@ -1,0 +1,4 @@
+Modèle,Accuracy,F1 macro,F1 pondéré,Kappa de Cohen,F1 negative,F1 neutral,F1 positive,F1 macro validation,Temps entraînement (s),Paramètres
+Classe majoritaire,0.594,0.2484,,,,,,,,
+Naive Bayes (TF-IDF),0.7386,0.6757,0.7285,0.4965,0.6175,0.8155,0.5941,0.6787,3.2385,33840.0
+Transformer léger,0.6963,0.6473,0.6965,0.4528,0.5896,0.7759,0.5762,0.6704,97.6213,311299.0

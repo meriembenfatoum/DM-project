@@ -1,0 +1,8 @@
+,RMSE (log-vol),RMSE (log-vol),RMSE (log-vol),R²,R²,R²
+Bloc,val,test,test2,val,test,test2
+Modèle,,,,,,
+LSTM ensemble,0.4205,0.4141,0.4554,0.0177,0.1393,0.4221
+Persistance vol_20 (référence),0.5041,0.5425,0.5344,-0.4117,-0.4771,0.2042
+Persistance vol_60,0.475,0.4808,0.5316,-0.2535,-0.1604,0.2127
+RNN ensemble,0.418,0.4119,0.4557,0.0293,0.1485,0.4214
+Régression linéaire (dernier jour),0.4307,0.4233,0.4836,-0.0305,0.1006,0.3483

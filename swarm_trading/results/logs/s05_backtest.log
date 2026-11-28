@@ -1,0 +1,77 @@
+[    0.4s] Architecture technique utilisée : rnn | sentiment : nb | sentiment dans le risque : False
+[    4.7s] Buy & Hold (équipondéré): 1 combinaisons, meilleur Sharpe val=2.219 avec {}
+[   11.3s] Technique seul: 15 combinaisons, meilleur Sharpe val=2.449 avec {'theta': 1.0, 'min_hold': 10}
+[   30.6s] Technique + Sentiment: 45 combinaisons, meilleur Sharpe val=2.749 avec {'theta': 0.5, 'w_sent': 0.5, 'min_hold': 10}
+[   61.8s] Technique + Risque: 75 combinaisons, meilleur Sharpe val=2.790 avec {'theta': 0.5, 'tau': 0.184652, 'min_hold': 10}
+[   63.8s] Overlay risque seul: 5 combinaisons, meilleur Sharpe val=2.379 avec {'tau': 1.01}
+[  160.8s] Swarm complet: 225 combinaisons, meilleur Sharpe val=2.790 avec {'theta': 0.5, 'w_sent': 0.0, 'tau': 0.184652, 'min_hold': 10, 'theta_nonews': 0.5, 'tau_nonews': 0.184652}
+[  160.9s] Calibration terminée en 160s
+[  173.1s] 
+=== Test (2014-01 → 2016-06) ===
+                           Rendement total   CAGR  Volatilité ann.  Sharpe  Sortino  Max Drawdown  Calmar  Jours gagnants  Exposition moy.  Turnover ann.  Nb transactions  Sharpe IC95 bas  Sharpe IC95 haut
+Stratégie                                                                                                                                                                                                   
+Buy & Hold (équipondéré)            0.709  0.240            0.195   1.204    1.669        -0.194   1.235           0.549            1.001          0.402                6            0.016             2.497
+Technique seul                      0.342  0.125            0.142   0.905    1.174        -0.102   1.225           0.524            0.618         18.169              271           -0.038             2.193
+Technique + Sentiment               0.222  0.084            0.160   0.582    0.761        -0.182   0.461           0.511            0.751         29.956              447           -0.606             1.896
+Technique + Risque                  0.048  0.019            0.080   0.272    0.366        -0.087   0.217           0.500            0.423         20.195              456           -1.087             1.822
+Overlay risque seul                 0.344  0.126            0.122   1.034    1.460        -0.113   1.117           0.548            0.676          1.906              134           -0.129             2.309
+Swarm complet                       0.048  0.019            0.080   0.272    0.366        -0.087   0.217           0.500            0.423         20.195              456           -1.087             1.822
+[  189.7s] 
+=== Test 2 (2016-07 → 2020-03, sans news) ===
+                           Rendement total   CAGR  Volatilité ann.  Sharpe  Sortino  Max Drawdown  Calmar  Jours gagnants  Exposition moy.  Turnover ann.  Nb transactions  Sharpe IC95 bas  Sharpe IC95 haut
+Stratégie                                                                                                                                                                                                   
+Buy & Hold (équipondéré)            2.005  0.342            0.286   1.175    1.388        -0.358   0.956           0.585            1.001          0.268                6            0.233             2.258
+Technique seul                      1.758  0.312            0.198   1.469    1.840        -0.208   1.498           0.568            0.677         17.883              400            0.605             2.459
+Technique + Sentiment               1.713  0.306            0.211   1.371    1.769        -0.207   1.477           0.571            0.765         25.731              576            0.518             2.305
+Technique + Risque                  0.621  0.138            0.095   1.411    1.906        -0.101   1.362           0.558            0.516         20.265              735            0.315             2.371
+Overlay risque seul                 1.077  0.216            0.132   1.548    2.017        -0.150   1.436           0.586            0.686          1.852              235            0.452             2.541
+Swarm complet                       0.621  0.138            0.095   1.411    1.906        -0.101   1.362           0.558            0.516         20.265              735            0.315             2.371
+[  189.7s] Répartition des décisions :
+                                                                 HOLD  BUY  SELL
+Test (2014-01 → 2016-06)              Buy & Hold (équipondéré)  3768    6     0
+                                      Technique seul            3503  136   135
+                                      Technique + Sentiment     3327  226   221
+                                      Technique + Risque        3318  222   234
+                                      Overlay risque seul       3640   64    70
+                                      Swarm complet             3318  222   234
+Test 2 (2016-07 → 2020-03, sans news) Buy & Hold (équipondéré)  5652    6     0
+                                      Technique seul            5258  200   200
+                                      Technique + Sentiment     5082  288   288
+                                      Technique + Risque        4923  345   390
+                                      Overlay risque seul       5423   98   137
+                                      Swarm complet             4923  345   390
+[  427.2s] Apport des améliorations :
+                                      Version du swarm Période  Sharpe  Max Drawdown  Rendement total  Turnover ann.  Nb transactions
+0                              v2 : sans amélioration    Test  -0.333        -0.130           -0.071         12.819              333
+1                              v2 : sans amélioration  Test 2   1.692        -0.088            0.696         16.871              691
+2                + prévision de volatilité (LSTM/RNN)    Test  -0.177        -0.141           -0.044         37.567              843
+3                + prévision de volatilité (LSTM/RNN)  Test 2   1.590        -0.097            0.639         17.078              669
+4  + prévision de vol. + durée min. de détention (v3)    Test   0.272        -0.087            0.048         20.195              456
+5  + prévision de vol. + durée min. de détention (v3)  Test 2   1.411        -0.101            0.621         20.265              735
+6             Overlay risque — volatilité passée (v2)    Test   0.919        -0.097            0.299          3.236              192
+7             Overlay risque — volatilité passée (v2)  Test 2   1.628        -0.134            1.118          2.657              285
+8             Overlay risque — volatilité prévue (v3)    Test   1.034        -0.113            0.344          1.906              134
+9             Overlay risque — volatilité prévue (v3)  Test 2   1.548        -0.150            1.077          1.852              235
+[  451.8s] Sensibilité a posteriori au seuil de veto τ :
+    Période             Variante      τ  Sharpe  Max Drawdown   CAGR  Exposition moy.
+0     Test        Swarm complet  0.163   0.028        -0.116 -0.000            0.300
+1     Test  Overlay risque seul  0.163   0.648        -0.088  0.049            0.445
+2     Test        Swarm complet  0.171   0.136        -0.099  0.007            0.355
+3     Test  Overlay risque seul  0.171   0.730        -0.110  0.064            0.513
+4     Test        Swarm complet  0.185   0.272        -0.087  0.019            0.423
+5     Test  Overlay risque seul  0.185   0.637        -0.121  0.061            0.589
+6     Test        Swarm complet  0.197   0.295        -0.112  0.023            0.470
+7     Test  Overlay risque seul  0.197   0.825        -0.125  0.091            0.630
+8     Test        Swarm complet  1.010   0.536        -0.105  0.050            0.522
+9     Test  Overlay risque seul  1.010   1.034        -0.113  0.126            0.676
+10  Test 2        Swarm complet  0.163   1.211        -0.086  0.094            0.403
+11  Test 2  Overlay risque seul  0.163   1.243        -0.133  0.128            0.539
+12  Test 2        Swarm complet  0.171   1.439        -0.097  0.126            0.452
+13  Test 2  Overlay risque seul  0.171   1.412        -0.129  0.160            0.594
+14  Test 2        Swarm complet  0.185   1.411        -0.101  0.138            0.516
+15  Test 2  Overlay risque seul  0.185   1.502        -0.142  0.185            0.646
+16  Test 2        Swarm complet  0.197   1.510        -0.114  0.161            0.538
+17  Test 2  Overlay risque seul  0.197   1.483        -0.142  0.194            0.673
+18  Test 2        Swarm complet  1.010   1.571        -0.119  0.183            0.559
+19  Test 2  Overlay risque seul  1.010   1.548        -0.150  0.216            0.686
+[  453.2s] Étape 5 terminée.

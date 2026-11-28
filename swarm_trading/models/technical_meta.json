@@ -1,0 +1,46 @@
+{
+  "lstm": {
+    "calib": {
+      "mu": 0.5099584460258484,
+      "sd": 0.013158770278096199
+    },
+    "n_params": 6177
+  },
+  "rnn": {
+    "calib": {
+      "mu": 0.5088299512863159,
+      "sd": 0.019313961267471313
+    },
+    "n_params": 1569
+  },
+  "features": [
+    "ret_1",
+    "ret_5",
+    "ret_20",
+    "vol_20",
+    "rsi_14",
+    "macd_hist",
+    "bb_pos",
+    "dist_sma50",
+    "dist_sma200",
+    "atr_14",
+    "vol_z",
+    "hl_range",
+    "qqq_ret_1",
+    "qqq_ret_20"
+  ],
+  "seq_len": 30,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizon": 1,
+  "label": "y_up_1",
+  "selected_cell": "rnn",
+  "val_auc": {
+    "lstm": 0.4977258073559094,
+    "rnn": 0.5148786162816775
+  },
+  "n_train_sequences": 11884
+}

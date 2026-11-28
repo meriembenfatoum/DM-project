@@ -1,0 +1,29 @@
+[    0.0s] train=3483 val=387 test=968
+[    3.3s] NB meilleurs hyperparamètres : {'nb__alpha': 0.1, 'tfidf__ngram_range': (1, 2)} CV F1 = 0.6734 (3.2s)
+[  100.9s] Transformer meilleur F1 val = 0.6704 (97.6s, 30 époques)
+[  101.1s] 
+                       Accuracy  F1 macro  F1 pondéré  Kappa de Cohen  F1 negative  F1 neutral  F1 positive  F1 macro validation  Temps entraînement (s)  Paramètres
+Modèle                                                                                                                                                             
+Classe majoritaire      0.5940    0.2484         NaN             NaN          NaN         NaN          NaN                  NaN                     NaN         NaN
+Naive Bayes (TF-IDF)    0.7386    0.6757      0.7285          0.4965       0.6175      0.8155       0.5941               0.6787                  3.2385     33840.0
+Transformer léger       0.6963    0.6473      0.6965          0.4528       0.5896      0.7759       0.5762               0.6704                 97.6213    311299.0
+[  101.1s] McNemar : NB juste/Transformer faux=137, NB faux/Transformer juste=96, p=0.0086
+[  101.1s] Modèle retenu pour l'agent (critère : F1 macro validation) : nb
+[  104.6s] Sentiment journalier calculé sur 1990 jours en 2.5s
+[  105.6s] Répartition des classes prédites sur titres Reddit :
+           Part prédite  Part dans FinancialPhraseBank
+neutral          0.895                          0.594
+positive         0.081                          0.282
+negative         0.024                          0.125
+[  105.6s] Lien sentiment(t) ↔ rendement QQQ(t+1) :
+                        Période         Feature  Spearman ρ  p-value     n
+0  Entraînement (2008-08→2012)       sent_mean     -0.0401   0.1820  1107
+1  Entraînement (2008-08→2012)          sent_z     -0.0271   0.3669  1107
+2  Entraînement (2008-08→2012)  sent_neg_share     -0.0651   0.0302  1107
+3              Validation 2013       sent_mean     -0.1292   0.0403   252
+4              Validation 2013          sent_z     -0.1282   0.0420   252
+5              Validation 2013  sent_neg_share      0.1035   0.1011   252
+6          Test (2014→2016-06)       sent_mean     -0.0255   0.5224   629
+7          Test (2014→2016-06)          sent_z     -0.0271   0.4978   629
+8          Test (2014→2016-06)  sent_neg_share     -0.0207   0.6045   629
+[  105.8s] Étape 2 terminée.
